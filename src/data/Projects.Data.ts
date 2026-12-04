@@ -3,29 +3,34 @@ import type { ProjectTypes } from "../types/ProjectTypes";
 export const ProjectsData: ProjectTypes[] = [
   {
     id: 1,
-    title: "Blogify",
+    title: "Fimmi",
     description:
-      "Maqolalar va blog postlarini yaratish, tahrirlash hamda ulashish uchun mo'ljallangan qulay platforma.",
-    image: "/blogify.png",
-    link: "https://blogify-isfandiyorr.netlify.app",
-    techs: ["React", "Next.js", "Tailwind"],
+      "O‘zbekiston aholisi uchun mahsulotlar, xizmatlar va boshqa e’lonlarni joylashtirish hamda topish imkonini beruvchi zamonaviy e’lonlar platformasi.",
+    image: "/fimmi.png",
+    link: "https://reklama-uz-nine.vercel.app/",
   },
   {
     id: 2,
-    title: "Unsplash Gallery",
+    title: "Blogify",
     description:
-      "Rasmlarni qidirish, yuklab olish va saqlash imkonini beruvchi interaktiv galereya ilovasi.",
-    image: "/unsplash.png",
-    link: "https://unsplash-isfandiyor.netlify.app",
-    techs: ["JavaScript", "Unsplash API", "CSS"],
+      "Maqolalar va blog postlarini yaratish, tahrirlash hamda boshqalar bilan ulashish uchun mo‘ljallangan qulay platforma.",
+    image: "/blogify.png",
+    link: "https://blogify-isfandiyorr.netlify.app",
   },
   {
     id: 3,
+    title: "Unsplash Gallery",
+    description:
+      "Turli xil rasmlarni qidirish, ko‘rish va yuklab olish imkonini beruvchi interaktiv galereya ilovasi.",
+    image: "/unsplash.png",
+    link: "https://unsplash-isfandiyor.netlify.app",
+  },
+  {
+    id: 4,
     title: "Finance Tracker",
     description:
-      "Daromad va xarajatlarni hisoblab boruvchi, kirim-chiqim statistikalarini ko'rsatuvchi moliya paneli.",
+      "Daromad va xarajatlarni kuzatish, moliyaviy holatni tahlil qilish hamda statistika orqali boshqarish imkonini beruvchi moliyaviy ilova.",
     image: "/trackker.png",
     link: "https://expence-trackker.netlify.app",
-    techs: ["React", "Chart.js", "Tailwind"],
   },
 ];

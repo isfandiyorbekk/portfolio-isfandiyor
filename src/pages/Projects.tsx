@@ -24,7 +24,7 @@ export default function ProjectsPage() {
               <div className="absolute -inset-px bg-gradient-to-r from-purple-600 to-indigo-600 rounded-3xl opacity-0 group-hover:opacity-20 transition duration-500 -z-10 blur-xl"></div>
 
               {/* Rasm va Zoom effekti */}
-              <div className="relative h-56 w-full bg-slate-950 overflow-hidden">
+              <div className="relative h-46 w-full bg-slate-950 overflow-hidden">
                 <img
                   src={project.image}
                   alt={project.title}
@@ -43,18 +43,6 @@ export default function ProjectsPage() {
                   <p className="text-slate-300 text-base leading-relaxed font-light">
                     {project.description}
                   </p>
-
-                  {/* Kichik texnologiya teglar (Badges) */}
-                  <div className="flex flex-wrap gap-2 pt-2">
-                    {project.techs.map((tech) => (
-                      <span
-                        key={tech}
-                        className="px-2.5 py-1 text-xs font-mono text-purple-300 bg-slate-800/90 border border-slate-700/60 rounded-lg"
-                      >
-                        {tech}
-                      </span>
-                    ))}
-                  </div>
                 </div>
                 <div className="pt-2">
                   <a

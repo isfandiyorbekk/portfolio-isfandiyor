@@ -4,5 +4,4 @@ export interface ProjectTypes {
   description: string;
   image: string;
   link: string;
-  techs: string[];
 }

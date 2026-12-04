@@ -41,8 +41,8 @@ export default function ContactPage() {
         </svg>
       ),
       title: "EMAIL",
-      value: "isfandiyorbekmahammadjonov@gmail.com",
-      link: "mailto:isfandiyorbekmahammadjonov@gmail.com",
+      value: "isfandiyorbekm@gmail.com",
+      link: "mailto:isfandiyorbekm@gmail.com",
     },
     {
       id: 3,
