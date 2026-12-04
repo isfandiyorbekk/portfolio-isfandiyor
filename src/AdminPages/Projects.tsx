@@ -65,24 +65,7 @@ function Projects() {
                         <span>{project.title}</span>
                       </div>
                     </td>
-                    <td className="p-4">
-                      <div className="flex flex-wrap gap-1.5">
-                        {Array.isArray(project.techs) ? (
-                          project.techs.map((tech: string, i: number) => (
-                            <span
-                              key={i}
-                              className="px-2 py-0.5 rounded-md bg-slate-800 border border-slate-700/60 text-[10px] text-slate-300 font-medium"
-                            >
-                              {tech}
-                            </span>
-                          ))
-                        ) : (
-                          <span className="text-slate-400">
-                            {project.techs}
-                          </span>
-                        )}
-                      </div>
-                    </td>
+                    <td className="p-4"></td>
 
                     <td className="p-4">
                       {project.link ? (
